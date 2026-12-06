@@ -538,7 +538,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Kaggle Datasets', url: 'https://www.kaggle.com/datasets', type: 'repo' },
       { title: 'UCI ML Repository', url: 'https://archive.ics.uci.edu/datasets', type: 'repo' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-1470-building-a-complete-exploratory?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
 
   // ──────────────────────────────────────────────────────────────────────────
