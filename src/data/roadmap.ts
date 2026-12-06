@@ -506,7 +506,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Matplotlib Official Tutorials', url: 'https://matplotlib.org/stable/tutorials/index.html', type: 'docs' },
       { title: 'Seaborn Tutorial', url: 'https://seaborn.pydata.org/tutorial.html', type: 'tutorial' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/data-visualization-with-python-a?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 14,
