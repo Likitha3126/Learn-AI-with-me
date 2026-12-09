@@ -572,7 +572,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: '3Blue1Brown — Essence of Linear Algebra', url: 'https://www.3blue1brown.com/topics/linear-algebra', type: 'video' },
       { title: 'Khan Academy — Vectors', url: 'https://www.khanacademy.org/math/linear-algebra/vectors-and-spaces', type: 'tutorial' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-1570-vectors-and-matrices-explained?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 16,
@@ -601,7 +602,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'NumPy — Linear Algebra', url: 'https://numpy.org/doc/stable/reference/routines.linalg.html', type: 'docs' },
       { title: '3Blue1Brown — Matrix Multiplication', url: 'https://www.3blue1brown.com/topics/linear-algebra', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-1670-advanced-matrix-operations?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 17,
