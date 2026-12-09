@@ -632,7 +632,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Khan Academy — Derivatives', url: 'https://www.khanacademy.org/math/ap-calculus-ab/ab-differentiation-1-new', type: 'tutorial' },
       { title: '3Blue1Brown — The Essence of Calculus', url: 'https://www.3blue1brown.com/topics/calculus', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-1770-derivatives-explained-the?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 18,
