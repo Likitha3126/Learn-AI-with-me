@@ -661,7 +661,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Khan Academy — Multivariable Calculus', url: 'https://www.khanacademy.org/math/multivariable-calculus', type: 'tutorial' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-1870-gradients-explained-the?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 19,
