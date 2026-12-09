@@ -720,7 +720,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'NumPy Random Distributions', url: 'https://numpy.org/doc/stable/reference/random/generator.html', type: 'docs' },
       { title: 'StatQuest — Normal Distribution', url: 'https://statquest.org/', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2070-statistics-and-probability?r=8xcaev&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+    published: true,
   },
   {
     day: 21,
