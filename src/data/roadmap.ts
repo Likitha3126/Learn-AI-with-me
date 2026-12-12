@@ -750,7 +750,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Pandas — Correlation', url: 'https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html', type: 'docs' },
       { title: 'StatQuest — P-values', url: 'https://statquest.org/', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2170-correlation-and-hypothesis?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
 
   // ──────────────────────────────────────────────────────────────────────────
