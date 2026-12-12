@@ -842,7 +842,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — Dataset Transformations', url: 'https://scikit-learn.org/stable/data_transforms.html', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2470-features-labels-and-datasets?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 25,
