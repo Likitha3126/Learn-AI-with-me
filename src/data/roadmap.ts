@@ -901,7 +901,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Scikit-learn — Linear Regression', url: 'https://scikit-learn.org/stable/modules/linear_model.html', type: 'docs' },
       { title: 'StatQuest — Linear Regression', url: 'https://statquest.org/', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2670-linear-regression-explained?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 27,
