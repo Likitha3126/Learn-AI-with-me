@@ -930,7 +930,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — Logistic Regression', url: 'https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2770-logistic-regression-explained?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 28,
