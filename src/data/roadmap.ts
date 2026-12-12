@@ -784,7 +784,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Google ML Crash Course — Introduction', url: 'https://developers.google.com/machine-learning/crash-course/ml-intro', type: 'tutorial' },
       { title: 'fast.ai — Practical Deep Learning Introduction', url: 'https://course.fast.ai/', type: 'tutorial' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2270-ai-vs-machine-learning-vs?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 23,
