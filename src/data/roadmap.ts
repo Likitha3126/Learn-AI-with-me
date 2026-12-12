@@ -960,7 +960,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Scikit-learn — Model Evaluation', url: 'https://scikit-learn.org/stable/modules/model_evaluation.html', type: 'docs' },
       { title: 'StatQuest — ROC and AUC', url: 'https://statquest.org/', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2870-classification-metrics-explained?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
 
   // ──────────────────────────────────────────────────────────────────────────
