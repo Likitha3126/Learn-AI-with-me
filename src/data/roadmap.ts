@@ -813,7 +813,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — Choosing the Right Estimator', url: 'https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-2370-supervised-vs-unsupervised?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 24,
