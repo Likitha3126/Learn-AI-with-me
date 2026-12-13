@@ -1231,7 +1231,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — Ridge and Lasso', url: 'https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-3770-from-machine-learning-models?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 38,
