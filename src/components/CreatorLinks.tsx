@@ -19,7 +19,7 @@ export function CreatorLinks({ variant = 'inline', className = '' }: CreatorLink
     },
     {
       name: 'X (Twitter)',
-      label: '@Likitha_3126 on X',
+      label: '@_LearnAIwithMe_ on X',
       href: creator.xUrl,
       icon: <Twitter size={14} />,
       description: 'Daily thoughts and progress updates',
