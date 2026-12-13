@@ -1051,7 +1051,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — KNN', url: 'https://scikit-learn.org/stable/modules/neighbors.html', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-3170-k-nearest-neighbors-knn?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 32,
