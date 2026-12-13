@@ -14,7 +14,6 @@ export const siteConfig = {
   creator: {
     name: 'Likitha',
     tagline: 'Documenting every step of the AI engineering journey in public.',
-    xUrl: 'https://x.com/_LearnAIwithMe_?s=20',
     githubUrl: 'https://github.com/Likitha3126',
     substackProfileUrl:
       'https://substack.com/@likitha3126?r=8xcaev&utm_campaign=profile&utm_medium=profile-page',
@@ -22,7 +21,6 @@ export const siteConfig = {
 
   /** Centralized external profile links */
   links: {
-    twitter: 'https://x.com/_LearnAIwithMe_?s=20',
     github: 'https://github.com/Likitha3126',
     substack:
       'https://substack.com/@likitha3126?r=8xcaev&utm_campaign=profile&utm_medium=profile-page',

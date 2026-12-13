@@ -1,5 +1,5 @@
 import { siteConfig } from '../data/siteConfig'
-import { Github, Twitter, Substack } from './Icons'
+import { Github, Substack } from './Icons'
 
 interface CreatorLinksProps {
   variant?: 'inline' | 'cards' | 'footer'
@@ -18,13 +18,6 @@ export function CreatorLinks({ variant = 'inline', className = '' }: CreatorLink
       description: 'Articles, essays, and deep dives',
     },
     {
-      name: 'X (Twitter)',
-      label: '@_LearnAIwithMe_ on X',
-      href: creator.xUrl,
-      icon: <Twitter size={14} />,
-      description: 'Daily thoughts and progress updates',
-    },
-    {
       name: 'GitHub',
       label: 'Likitha3126 on GitHub',
       href: creator.githubUrl,
@@ -35,7 +28,7 @@ export function CreatorLinks({ variant = 'inline', className = '' }: CreatorLink
 
   if (variant === 'cards') {
     return (
-      <div className={`grid grid-cols-1 sm:grid-cols-3 gap-3 ${className}`}>
+      <div className={`grid grid-cols-1 sm:grid-cols-2 gap-3 ${className}`}>
         {links.map((link) => (
           <a
             key={link.name}
