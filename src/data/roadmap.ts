@@ -1202,7 +1202,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
       { title: 'Scikit-learn — Validation Curves', url: 'https://scikit-learn.org/stable/modules/learning_curve.html', type: 'docs' },
       { title: 'StatQuest — Bias and Variance', url: 'https://statquest.org/', type: 'video' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-3670-saving-and-loading-machine?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 37,
