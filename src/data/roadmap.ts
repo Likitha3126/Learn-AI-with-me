@@ -1080,7 +1080,8 @@ Writing consolidates learning. This practice alone will make the 70-day challeng
     resources: [
       { title: 'Scikit-learn — Support Vector Machines', url: 'https://scikit-learn.org/stable/modules/svm.html', type: 'docs' },
     ],
-    published: false,
+    substackUrl:"https://likitha3126.substack.com/p/day-3270-support-vector-machines?r=8xcaev&utm_campaign=post-expanded-share&utm_medium=web",
+    published: true,
   },
   {
     day: 33,
